@@ -1,0 +1,42 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f2937 0%, #374151 25%, #4b5563 50%, #6b7280 100%);
+}
+
+/* Professional background patterns */
+.tourism-bg {
+  background-image: 
+    radial-gradient(circle at 20% 20%, rgba(75, 85, 99, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(107, 114, 128, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(156, 163, 175, 0.05) 0%, transparent 50%);
+}
+
+/* Safety-themed animations */
+.safety-pulse {
+  animation: safety-pulse 2s ease-in-out infinite;
+}
+
+@keyframes safety-pulse {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.4);
+    transform: scale(1);
+  }
+  50% { 
+    box-shadow: 0 0 30px rgba(34, 197, 94, 0.6);
+    transform: scale(1.02);
+  }
+}
+
+.danger-pulse {
+  animation: danger-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes danger-pulse {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+  }
+  50% { 
+    box-shadow: 0 0 40px rgba(239, 68, 68, 0.8);
+  }
+}
